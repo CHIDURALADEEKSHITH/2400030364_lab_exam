@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Poppins, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    header,
+    footer {
+      background: #0077cc;
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem;
+    }
+
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+      padding: 1rem;
+    }
+
+    section {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 0 8px #ccc;
+      flex: 1 1 300px;
+      max-width: 500px;
+    }
+
+    h2 {
+      color: #0077cc;
+    }
+
+    .project {
+      background: #eef7ff;
+      padding: 0.8rem;
+      border-radius: 8px;
+      margin-top: 0.8rem;
+    }
+
+    @media (max-width: 700px) {
+      main {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Deekshith Chidurala</h1>
+    <p> | KL University</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>About Me</h2>
+      <p>
+        I'm Deekshith, a front-end developer passionate about creating responsive,
+        user-friendly designs.
+      </p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="project">
+        <b>Portfolio Website:</b> Built using HTML, CSS & Flexbox.
+      </div>
+
+      <div class="project">
+        <b>Student Portal UI:</b> Dashboard layout using CSS Grid.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Deekshith Chidurala
+  </footer>
+</body>
+</html>
